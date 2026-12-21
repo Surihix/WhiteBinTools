@@ -157,6 +157,8 @@ namespace WhiteBinTools.Filelist
                 if (gameCode == GameCode.dirge)
                 {
                     whiteFileInfoData.FilePath = PathGenerator.GenerateDirgePath(fileCode);
+                    whiteFileInfoData.FilePath = whiteFileInfoData.FilePath.Replace("\\", "/");
+
                     whiteFileInfoData.IsPathGenerated = true;
 
                     if (whiteFileInfoData.FilePath == "")
