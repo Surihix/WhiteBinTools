@@ -124,7 +124,7 @@ namespace WhiteBinTools.Repack
                 FilelistCrypto.EncryptProcess(newFilelistFile, logWriter);
             }
 
-            logWriter.LogMessage($"\nFinished repacking file(s) to \"{whiteBinName}\"");
+            logWriter.LogMessage($"\nFinished repacking directory to \"{whiteBinName}\"");
         }
     }
 }

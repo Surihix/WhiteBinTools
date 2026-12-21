@@ -89,7 +89,7 @@ namespace WhiteBinTools.Unpack
 
             if (hasExtracted)
             {
-                logWriter.LogMessage($"\nFinished unpacking file from \"{whiteBinName}\"");
+                logWriter.LogMessage($"\nFinished unpacking directory from \"{whiteBinName}\"");
 
                 if (duplicateCounter > 0)
                 {
@@ -98,7 +98,7 @@ namespace WhiteBinTools.Unpack
             }
             else
             {
-                logWriter.LogMessage("Specified file does not exist. please specify a valid file path.");
+                logWriter.LogMessage("Specified directory does not exist. please specify a valid file path.");
             }
         }
     }

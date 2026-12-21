@@ -69,7 +69,7 @@ namespace WhiteBinTools.Unpack
 
             if (hasExtracted)
             {
-                logWriter.LogMessage($"\nFinished unpacking file from \"{whiteBinName}\"");
+                logWriter.LogMessage($"\nFinished unpacking file(s) from \"{whiteBinName}\"");
 
                 if (duplicateCounter > 0)
                 {
