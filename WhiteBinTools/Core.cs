@@ -15,7 +15,7 @@ namespace WhiteBinTools
         {
             Console.OutputEncoding = System.Text.Encoding.UTF8;
             Console.WriteLine("");
-            Console.WriteLine("[WhiteBinTools v2.0.0]");
+            Console.WriteLine("[WhiteBinTools v2.0.1]");
             Console.WriteLine("");
 
             // Check for arg length to see
